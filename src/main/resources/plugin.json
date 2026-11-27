@@ -1,3 +1,6 @@
 {
-  "main": "com.example.InitHello"
+  "main": "com.example.InitHello",
+  "identifier": "HelloWorldExtension",
+  "version": "v1.0",
+  "author": "Werwolf2303"
 }

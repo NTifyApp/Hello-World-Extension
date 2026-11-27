@@ -14,4 +14,15 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
+    <dependencies>
+        <!-- Expects NTify to be checked out next to this project and already built -->
+        <dependency>
+            <groupId>de.werwolf2303</groupId>
+            <artifactId>NTify</artifactId>
+            <version>Nightly</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/../NTify/target/NTify.jar</systemPath>
+        </dependency>
+    </dependencies>
+
 </project>
